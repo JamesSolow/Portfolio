@@ -22,15 +22,15 @@ The horizontal-velocity comparisons show small differences between raw and clean
 |---|---|
 | ![U in earth coordinates: GMM-cleaned and raw velocity comparison](assets/oceanography-seeps-2024/U_GMM_raw_Compare.png) | ![V in earth coordinates: GMM-cleaned and raw velocity comparison](assets/oceanography-seeps-2024/V_GMM_raw_Compare.png) |
 
-![U 36-hour low-pass velocity over the water column, with near-bed detail](assets/oceanography-seeps-2024/U_GMM_LP36.png)
-
-![V 36-hour low-pass velocity over the water column, with near-bed detail](assets/oceanography-seeps-2024/V_GMM_LP36.png)
-
 | Vertical velocity, beams 1–4 (W14) | Vertical velocity, beam 5 (W5) |
 |---|---|
 | ![W14 in earth coordinates: GMM-cleaned and raw velocity comparison](assets/oceanography-seeps-2024/W14_GMM_raw_compare.png) | ![W5 in earth coordinates: GMM-cleaned and raw velocity comparison](assets/oceanography-seeps-2024/W5_GMM_raw_compare.png) |
 
 ![Eight-point signed shear: raw versus 36-hour low-pass shear](assets/oceanography-seeps-2024/Signed_Shear_Raw_vs_SLP.png)
+
+![U 36-hour low-pass velocity over the water column, with near-bed detail](assets/oceanography-seeps-2024/U_GMM_LP36.png)
+
+![V 36-hour low-pass velocity over the water column, with near-bed detail](assets/oceanography-seeps-2024/V_GMM_LP36.png)
 
 ### Bathymetric influence
 
