@@ -36,6 +36,10 @@ The horizontal-velocity comparisons show small differences between raw and clean
 
 ![Effect of local bathymetry on vertical velocity](assets/oceanography-seeps-2024/BathymetryW.png)
 
+### Directional drag
+
+![Near-bed drag coefficient by flow direction, with first-harmonic fit, 95% bootstrap band, and 12-sector estimates](assets/oceanography-seeps-2024/Directional_Drag_Law.png)
+
 ## Duplin River Delft3D FM Model
 
 **Source:** [Deltf3d](https://github.com/JamesSolow/Deltf3d) · [Full README](https://github.com/JamesSolow/Deltf3d/blob/main/README.md)
